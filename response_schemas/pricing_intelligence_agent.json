@@ -1,0 +1,38 @@
+{
+  "agent_name": "AWOPIS Pricing Intelligence Agent",
+  "agent_id": "699d3a5f959192940d64b7fb",
+  "agent_type": "json",
+  "accessor": "result.response.result",
+  "has_module_outputs": false,
+  "schema": {
+    "work_order_summary": "string",
+    "recommended_price": "number",
+    "confidence_score": "number",
+    "price_breakdown": {
+      "base_labor_cost": "number",
+      "material_cost": "number",
+      "urgency_adjustment": "number",
+      "property_type_adjustment": "number",
+      "overhead_and_profit": "number",
+      "subtotal_before_tax": "number",
+      "estimated_tax": "number"
+    },
+    "market_comparison": {
+      "market_average": "number",
+      "market_low": "number",
+      "market_high": "number",
+      "position": "string"
+    },
+    "optimization_suggestions": ["string"],
+    "risk_flags": ["string"],
+    "pricing_factors": {
+      "service_type": "string",
+      "region": "string",
+      "urgency_level": "string",
+      "property_type": "string",
+      "labor_hours": "number",
+      "urgency_multiplier": "number",
+      "property_multiplier": "number"
+    }
+  }
+}

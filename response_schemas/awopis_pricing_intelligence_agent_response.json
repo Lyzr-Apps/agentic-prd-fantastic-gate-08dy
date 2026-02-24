@@ -1,0 +1,78 @@
+{
+  "agent_name": "AWOPIS Pricing Intelligence Agent",
+  "agent_id": "699d3a5f959192940d64b7fb",
+  "description": "An intelligent pricing recommendation engine that analyzes work order parameters and generates comprehensive pricing suggestions with breakdowns, confidence scores, and market comparisons.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "work_order_summary": "string",
+    "recommended_price": "number",
+    "confidence_score": "number",
+    "price_breakdown": {
+      "base_labor_cost": "number",
+      "material_cost": "number",
+      "urgency_adjustment": "number",
+      "property_type_adjustment": "number",
+      "overhead_and_profit": "number",
+      "subtotal_before_tax": "number",
+      "estimated_tax": "number"
+    },
+    "market_comparison": {
+      "market_average": "number",
+      "market_low": "number",
+      "market_high": "number",
+      "position": "string"
+    },
+    "optimization_suggestions": [
+      "string"
+    ],
+    "risk_flags": [
+      "string"
+    ],
+    "pricing_factors": {
+      "service_type": "string",
+      "region": "string",
+      "urgency_level": "string",
+      "property_type": "string",
+      "labor_hours": "number",
+      "urgency_multiplier": "number",
+      "property_multiplier": "number"
+    }
+  },
+  "example_response": {
+    "work_order_summary": "Brief summary of the work order analyzed",
+    "recommended_price": 0,
+    "confidence_score": 0,
+    "price_breakdown": {
+      "base_labor_cost": 0,
+      "material_cost": 0,
+      "urgency_adjustment": 0,
+      "property_type_adjustment": 0,
+      "overhead_and_profit": 0,
+      "subtotal_before_tax": 0,
+      "estimated_tax": 0
+    },
+    "market_comparison": {
+      "market_average": 0,
+      "market_low": 0,
+      "market_high": 0,
+      "position": "below_average, at_average, or above_average"
+    },
+    "optimization_suggestions": [
+      "sample string"
+    ],
+    "risk_flags": [
+      "sample string"
+    ],
+    "pricing_factors": {
+      "service_type": "sample string",
+      "region": "sample string",
+      "urgency_level": "sample string",
+      "property_type": "sample string",
+      "labor_hours": 0,
+      "urgency_multiplier": 0,
+      "property_multiplier": 0
+    }
+  }
+}
